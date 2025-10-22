@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megalodonts E-sports</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #0d0d0d;
+      color: #f1f1f1;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #00aaff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #f1f1f1;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00aaff;
+    }
+
+    .hero {
+      height: 85vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url("16216576-6858-4f2a-98b5-de27502b491a.png") center/contain no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      color: #00aaff;
+      text-shadow: 2px 2px 8px black;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2.2rem;
+      border-left: 5px solid #00aaff;
+      padding-left: 10px;
+    }
+
+    .about p {
+      max-width: 800px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .player {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .player:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00aaff;
+    }
+
+    .achievements ul {
+      list-style: square;
+      margin-left: 20px;
+    }
+
+    .matches table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    .matches th, .matches td {
+      border: 1px solid #00aaff;
+      padding: 10px;
+      text-align: center;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #00aaff;
+    }
+
+    footer p {
+      color: #aaa;
+    }
+
+    .socials a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #00aaff;
+      font-weight: bold;
+    }
+
+    .socials a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/mega.png" alt="Megalodonts Logo">
+    <nav>
+      <ul>
+        <li><a href="#about">Equipe</a></li>
+        <li><a href="#achievements">Conquistas</a></li>
+        <li><a href="#matches">Partidas</a></li>
+        <li><a href="#contact">Contato</a></li>
+        <li><a href="#contact">Produtos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Megalodonts E-sports</h1>
+  </section>
+
+  <section id="about" class="about">
+    <h2>SOBRE NÓS:</h2>
+    <p>O <strong>Megalodonts E-sports</strong> é um time competitivo de <strong>CS:GO</strong>, formado por jogadores apaixonados pelo cenário. 
+    Nosso objetivo é crescer no cenário nacional e internacional, levando sempre garra, estratégia e trabalho em equipe para cada partida.</p>
+    
+ <p>O JOGADOR FUNDADOR:
+   Guilherme Silva(responsável pelos mockups e administração do Instagram da empresa);
+<br/>
+    A JOGADORA DESIGNER:
+     Maria Paula Soares(responsável pelo manual de marca da empresa);
+<br/>
+    O JOGADOR HISTÓRICO:
+    Matheus Vougo(responsável pela história da empresa);
+<br/>
+    O JOGADOR PROGAMADOR 1:
+    Yuri Gonçalves(responsável pelo site da empresa);
+<br/>
+    O JOGADOR PROGAMADOR 2:
+    Victor Gabriel(responsável pelo site da empresa)
+ </p>
+</section>
+
+  <section id="achievements" class="achievements">
+    <h2>CONQUISTAS:</h2>
+    <ul>
+      <li>🏆 Campeão Torneio CS:GO Brasil 2024</li>
+      <li>🥈 Vice-campeão Copa E-sports LATAM 2023</li>
+      <li>🎖️ Top 4 Liga Online Global 2022</li>
+    </ul>
+  </section>
+
+  <section id="matches" class="matches">
+    <h2>PARTIDAS:</h2>
+    <table>
+      <tr>
+        <th>Data:</th>
+        <th>Adversário:</th>
+       <th>resultado:</th>
+      </tr>
+      <tr>
+        <td>31/09</td>
+        <td>Grécia</td>
+        <td>MEGALODONTS 50 X 30 GRÉCIA</td>
+      </tr>
+      <tr>
+        <td>19/10</td>
+        <td>T3rrifier</td>
+        <td>MEGALODONTS 50 X 10 T3RRIFIER</td>
+
+        <tr>
+          <td>19/08</td>
+          <td>Raikab</td>
+          <td>MEGALODONTS 60 X 0 RAIKAB</td>
+          
+          <tr>
+            <td>04/07</td>
+            <td>Majing</td>
+            <td>MEGALODONTS 100 X 10 MAJING</td>
+      </tr>
+    </table>
+    <section id="achievements" class="achievements">
+    <h2>PRODUTOS:</h2>
+  </section>
+  <section id="contact" class="contact">
+    <h2>CONTATO:</h2>
+    <p>Quer marcar um amistoso ou falar com nossa equipe? Entre em contato:</p>
+    <p>Email: <a href="mailto:contato@megalodonts.com">esportsmegalodont@gmail.com</a></p>
+    <div class="socials">
+      <a href="#">Instagram: @megalodonts_sports_oficial
+</a>
+
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Megalodonts E-sports - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
